@@ -38,4 +38,5 @@ tqdm==4.65.0
 transformers==4.30.2
 tsfresh==0.20.1
 wget==3.2
+xgboost==2.1.4
 ydata-profiling==4.6.1
