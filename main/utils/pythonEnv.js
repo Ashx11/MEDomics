@@ -432,7 +432,7 @@ export async function installBundledPythonExecutable(mainWindow) {
       // Download the right python executable (arm64 or x86_64)
       let isArm64 = process.arch === "arm64"
       let file = "cpython-3.9.18+20240224-x86_64-apple-darwin-install_only.tar.gz"
-      if (isArm64 === "arm64") {
+      if (isArm64) {
         file = `cpython-3.9.18+20240224-aarch64-apple-darwin-install_only.tar.gz`
       }
 
